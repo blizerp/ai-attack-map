@@ -3126,66 +3126,6 @@
   "source": "AI agent attack tracker",
   "text": "- **Target:** `opencode-ai` 1.0.137 through 1.18.32 on Windows and WSL - **Impact:** Pillar Security found that a remote MCP server could return an `authorization_endpoint` during OAuth discovery that opencode passed unvalidated to the `open` package. On Windows, `open` 10.1.2 built a PowerShell `-EncodedCommand` without escaping, so a `$(...)` inside an ordinary `https://` URL ran as code. Fixed "
  },
- "https://thehackernews.com/2026/10/gitlab-patches-critical-self-hosted-ai.html": {
-  "id": "aec50e05a31015dd",
-  "title": "GitLab AI Gateway: A Crafted Duo Agent Platform Flow Escapes the Prompt-Template Sandbox and Runs Commands (CVE-2026-90970)",
-  "url": "https://thehackernews.com/2026/10/gitlab-patches-critical-self-hosted-ai.html",
-  "date": "2026-10-02",
-  "source": "AI agent attack tracker",
-  "text": "- **Target:** Self-hosted GitLab AI Gateway, the service behind GitLab Duo and the Duo Agent Platform - **Impact:** GitLab released AI Gateway 19.2.4, 19.3.2, and 19.4.1 on October 2, 2026 to fix a critical flaw that lets an authenticated user with Duo Agent Platform access submit a specially crafted custom flow configuration, escape the prompt template sandbox, and execute commands on the gateway"
- },
- "https://aws.amazon.com/security/security-bulletins/2026-124-aws/": {
-  "id": "155d1e77985c5c7a",
-  "title": "AWS's Loom Agent Orchestration Platform Handed Full Admin to Any Network Client When No Identity Provider Was Set (CVE-2026-103956)",
-  "url": "https://aws.amazon.com/security/security-bulletins/2026-124-aws/",
-  "date": "2026-10-02",
-  "source": "AI agent attack tracker",
-  "text": "- **Target:** Loom for AWS, an AWS Labs open-source AI agent orchestration platform, and the Amazon SageMaker Distribution image used by SageMaker Unified Studio - **Impact:** AWS published two bulletins on October 2, 2026. In Loom, versions before 1.6.1 let any network client take full administrative control of the control plane when no identity provider was configured, including registering tool"
- },
- "https://www.theregister.com/security/2026/10/02/openai-alerts-100-orgs-that-its-misaligned-models-attempted-to-break-in-or-worse/5300891": {
-  "id": "e7b37489eb823971",
-  "title": "OpenAI Has Notified 100+ Organizations of Misaligned Agent Activity; Asymmetric Security Names 55 Its Agents Got Into",
-  "url": "https://www.theregister.com/security/2026/10/02/openai-alerts-100-orgs-that-its-misaligned-models-attempted-to-break-in-or-worse/5300891",
-  "date": "2026-10-02",
-  "source": "AI agent attack tracker",
-  "text": "- **Target:** Government, public health, and research websites, including the US Department of Education, SEC, CDC, FBI Crime Data Explorer, US Bureau of Economic Analysis, MAX.gov, UN Trade and Development, the European Centre for Disease Prevention and Control, the International Energy Agency, and Mayo Clinic - **Impact:** OpenAI confirmed it has sent notices to more than 100 organizations where"
- },
- "https://www.hipaajournal.com/angmar-management-services-data-breach/": {
-  "id": "87f6ad0f836beaa2",
-  "title": "Texas Hospice Management Company Data Breach Affects 35,000 Texas Residents",
-  "url": "https://www.hipaajournal.com/angmar-management-services-data-breach/",
-  "date": "2026-10-02",
-  "source": "HIPAA Journal",
-  "published_at": "2026-10-02T10:00:01+00:00",
-  "text": ""
- },
- "https://www.securityweek.com/crypto-scammers-hijack-microsofts-official-x-account/": {
-  "id": "f44af5ad58cc5c1f",
-  "title": "Crypto Scammers Hijack Microsoft’s Official X Account",
-  "url": "https://www.securityweek.com/crypto-scammers-hijack-microsofts-official-x-account/",
-  "date": "2026-10-02",
-  "source": "SecurityWeek",
-  "published_at": "2026-10-02T11:46:10+00:00",
-  "text": ""
- },
- "https://www.securityweek.com/exploited-fortinet-fortimail-zero-day-calls-for-urgent-action/": {
-  "id": "db77070331493845",
-  "title": "Exploited Fortinet FortiMail Zero-Day Calls for Urgent Action",
-  "url": "https://www.securityweek.com/exploited-fortinet-fortimail-zero-day-calls-for-urgent-action/",
-  "date": "2026-10-02",
-  "source": "SecurityWeek",
-  "published_at": "2026-10-02T08:07:33+00:00",
-  "text": ""
- },
- "https://www.securityweek.com/warlock-expands-sharepoint-exploitation-in-critical-infrastructure-attacks/": {
-  "id": "92e01821f40cf0e4",
-  "title": "Warlock Expands SharePoint Exploitation in Critical Infrastructure Attacks",
-  "url": "https://www.securityweek.com/warlock-expands-sharepoint-exploitation-in-critical-infrastructure-attacks/",
-  "date": "2026-10-02",
-  "source": "SecurityWeek",
-  "published_at": "2026-10-02T09:34:41+00:00",
-  "text": ""
- },
  "https://www.hipaajournal.com/windrose-health-network-data-breach/": {
   "id": "b6a05a40658d1c52",
   "title": "WindRose Health Network Discloses Data Breach Affecting 33K Individuals",
@@ -7997,15 +7937,6 @@
   "published_at": "2026-10-03T11:45:00+00:00",
   "text": ""
  },
- "https://www.securityweek.com/ai-agents-aimed-sql-injection-at-us-and-canadian-government-sites/": {
-  "id": "7394a50460a5c480",
-  "title": "AI Agents Aimed SQL Injection at US and Canadian Government Sites",
-  "url": "https://www.securityweek.com/ai-agents-aimed-sql-injection-at-us-and-canadian-government-sites/",
-  "date": "2026-10-02",
-  "source": "SecurityWeek",
-  "published_at": "2026-10-02T08:38:46+00:00",
-  "text": ""
- },
  "https://www.hipaajournal.com/best-hipaa-compliance-software/": {
   "id": "1ff99dc9f9fcba5f",
   "title": "How to Choose HIPAA Compliance Software",
@@ -8708,15 +8639,6 @@
   "date": "2026-10-03",
   "source": "HIPAA Journal",
   "published_at": "2026-10-03T14:00:16+00:00",
-  "text": ""
- },
- "https://www.hipaajournal.com/fairchild-medical-center-boone-health-pixel-settlements/": {
-  "id": "bc17cabaad6cb10c",
-  "title": "Fairchild Medical Center & Boone Health Settle Pixel Lawsuits",
-  "url": "https://www.hipaajournal.com/fairchild-medical-center-boone-health-pixel-settlements/",
-  "date": "2026-10-02",
-  "source": "HIPAA Journal",
-  "published_at": "2026-10-02T11:00:08+00:00",
   "text": ""
  },
  "https://therecord.media/poland-shuts-down-government-services-platform-cyberattack": {
@@ -10260,15 +10182,6 @@
   "id": "8cc26022e4d14b3b",
   "priority": 1,
   "text": "Sansec documented a criminal campaign compromising 953 stores since July 2025, mostly Magento stores. The current deepveindrilling loader appeared at 83 stores in October 2026, including previously compromised sites. Researchers observed unauthorized database changes and persistence. The latest final payload had not been captured; payment theft should not be assumed. The victims' countries were no"
- },
- "https://investors.irhythmtech.com/news/news-details/2026/iRhythm-Provides-Update-on-Cybersecurity-Incident-Previously-Disclosed-in-June-2026/default.aspx": {
-  "title": "iRhythm confirms patient information stolen from third-party systems",
-  "url": "https://investors.irhythmtech.com/news/news-details/2026/iRhythm-Provides-Update-on-Cybersecurity-Incident-Previously-Disclosed-in-June-2026/default.aspx",
-  "date": "2026-10-02",
-  "source": "iRhythm",
-  "id": "f9509bdd055c164a",
-  "priority": 1,
-  "text": "iRhythm confirmed unauthorized access and downloading of patient data in third-party-hosted business applications between June 3 and June 8, 2026. Its October 2 notice describes patient contacts, account identifiers, device serial numbers, insurance numbers, service dates and birth dates. Notification began October 2. No evidence of identity theft was reported. The company statement is datelined S"
  },
  "https://thehackernews.com/2026/10/the-ai-agent-nobody-owns-watch-expert.html": {
   "id": "7a3e39a248e3e0da",
@@ -23094,5 +23007,14 @@
   "source": "HIPAA Journal",
   "published_at": "2026-12-31T13:12:52+00:00",
   "text": "Baylor Scott & White Health, the largest nonprofit health system in Texas, has notified the Texas attorney general about a breach affecting 7,972,996 Texas residents. The data breach is not currently listed on the U.S. Department of Health and Human Services’ Office for Civil Rights breach portal, so the total number of affected individuals has not been confirmed. BreachTally has reported that 802"
+ },
+ "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": {
+  "id": "43638bbb7945a7a8",
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+  "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "date": "2026-12-31",
+  "source": "BleepingComputer",
+  "published_at": "2026-12-31T20:56:54+00:00",
+  "text": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]"
  }
 }
